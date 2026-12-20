@@ -1,0 +1,3 @@
+# Reference replay
+
+The summary and agreement tables record actual completed COCO mask replay on the frozen 200-scene cohort. The original archived sample-oracle correlation may be ill-conditioned for constant shifts; `oracle_geo_corrected_summary.csv` contains the corrected diagnostic. Other results use the original reference-specific residual or analytically computed population covariance. No fresh detector reassignment was conducted. Archive-based reproduction of main results is supported by the supplied code and input archives; the separate corrected diagnostic is provided as a verified result, not an automated reproduction step.

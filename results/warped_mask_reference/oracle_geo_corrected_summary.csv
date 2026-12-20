@@ -1,0 +1,17 @@
+detector,endpoint,model,n,mean,lo97_5,hi97_5,scope,reference
+RTDETR,overall,oracle_geo,199,0.03912807928295882,-0.09153125417683586,0.2142525336481228,also_warp_iou05,clean_box
+RTDETR,R-W boundary interaction,oracle_geo,178,0.13119401487311327,-0.1401013268442804,0.46680974916400314,also_warp_iou05,clean_box
+YOLO,overall,oracle_geo,188,0.07045438522143901,-0.08836705708402666,0.27224244253641205,also_warp_iou05,clean_box
+YOLO,R-W boundary interaction,oracle_geo,115,0.10538865740702529,-0.023392180541617815,0.2570263972690028,also_warp_iou05,clean_box
+RTDETR,overall,oracle_geo,199,1.2004541796704313,0.23852237595296275,3.6886277815181634,also_warp_iou05,warped_mask_box
+RTDETR,R-W boundary interaction,oracle_geo,178,-1.6545629389176,-7.254429303630053,0.545967423844697,also_warp_iou05,warped_mask_box
+YOLO,overall,oracle_geo,188,0.350653940754863,0.12331270021600939,0.6332783474480307,also_warp_iou05,warped_mask_box
+YOLO,R-W boundary interaction,oracle_geo,115,-0.2192093402938435,-0.7464708900580851,0.12679133449051314,also_warp_iou05,warped_mask_box
+RTDETR,overall,oracle_geo,199,0.04213486739269742,-0.08862164815250129,0.2167780115468667,fixed_archived_associations,clean_box
+RTDETR,R-W boundary interaction,oracle_geo,179,0.1524063679285122,-0.11915092961417621,0.4811650007303148,fixed_archived_associations,clean_box
+YOLO,overall,oracle_geo,188,0.07148981607311175,-0.0870813923010246,0.27339021243053246,fixed_archived_associations,clean_box
+YOLO,R-W boundary interaction,oracle_geo,115,0.1007688190945332,-0.028408788352859395,0.25128110572270074,fixed_archived_associations,clean_box
+RTDETR,overall,oracle_geo,199,1.2143422721645345,0.2533875266461662,3.6990048001889244,fixed_archived_associations,warped_mask_box
+RTDETR,R-W boundary interaction,oracle_geo,179,-1.567119421434359,-7.16284678748887,0.667645661277797,fixed_archived_associations,warped_mask_box
+YOLO,overall,oracle_geo,188,0.36049644627740335,0.1333175176035536,0.6426295450489464,fixed_archived_associations,warped_mask_box
+YOLO,R-W boundary interaction,oracle_geo,115,-0.25039135998290407,-0.7840612467673376,0.10465150606622449,fixed_archived_associations,warped_mask_box

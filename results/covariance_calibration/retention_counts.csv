@@ -1,0 +1,5 @@
+detector,stratum,objects,possible,reflect_matches,wrap_matches,common_matches,eligible_objects,eligible_scenes
+RTDETR,boundary,660,21120,18025,18318,17712,560,190
+RTDETR,interior,706,22592,16915,16929,16797,542,188
+YOLO,boundary,660,21120,13218,13603,12731,391,164
+YOLO,interior,706,22592,10015,10015,9899,303,139

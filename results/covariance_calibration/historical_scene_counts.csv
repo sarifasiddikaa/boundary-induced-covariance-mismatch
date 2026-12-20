@@ -1,0 +1,7 @@
+cohort,detector,overall_scenes,boundary_scenes,interior_scenes,both_strata,fold_rows
+E21_retrospective,RTDETR,24,23,22,21,1048
+E21_retrospective,YOLO,23,22,14,13,712
+E22_candidate_1,RTDETR,24,24,19,19,1452
+E22_candidate_1,YOLO,23,19,15,11,804
+development_shared_E19_E20,RTDETR,24,23,20,19,904
+development_shared_E19_E20,YOLO,23,20,14,11,488

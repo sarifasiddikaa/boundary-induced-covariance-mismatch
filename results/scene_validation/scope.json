@@ -1,0 +1,7 @@
+{
+  "retrospective": true,
+  "confidence": "descriptive 97.5% percentile scene bootstrap; not simultaneous",
+  "thresholds": "one-factor-at-a-time floors/clips/minimum matches; confidence and IoU require saved predictions",
+  "normalized": "boundary <= sigma, interior >= 3 sigma; changing object sets; no causal comparison",
+  "math": "half-sample symmetric filter, truncate=4; half-plane approximation at d=i+0.5"
+}

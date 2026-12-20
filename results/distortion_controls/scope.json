@@ -1,0 +1,6 @@
+{
+  "scenes": 200,
+  "subset": 100,
+  "new_predictions": 51200,
+  "claim": "Follow-up on reused scenes, not new independent validation. Crop is a stationary finite-kernel comparator; blur is a uniform post-warp Gaussian control, not a spatially varying PSF. Normalized regimes use changing strata; compare fixed strata on four-way common matches for paired changes. All intervals descriptive, not simultaneous or confirmatory."
+}

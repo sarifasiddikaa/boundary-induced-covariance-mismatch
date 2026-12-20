@@ -1,0 +1,3 @@
+config,regime,spec,detector,endpoint,model,n,mean,lo97_5,hi97_5,sd,halfwidth
+two_mode_original,fixed,original,RTDETR,overall_NLL_vs_diagonal,shrink_0_5,199,-0.09835846131441764,-0.11628497133577617,-0.08166761265265937,0.10760037291525547,0.0173086793415584
+two_mode_original,fixed,original,YOLO,overall_NLL_vs_diagonal,shrink_0_5,188,-0.1382170153178157,-0.16787859372325017,-0.1087176578012239,0.17868756334013855,0.029580467961013136

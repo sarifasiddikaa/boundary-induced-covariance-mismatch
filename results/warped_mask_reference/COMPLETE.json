@@ -1,0 +1,5 @@
+{
+  "scenes": 200,
+  "actual_warped_mask_analysis": true,
+  "scope": "archived clean matches only; cannot recover unseen/new warped associations without rerunning detector inference"
+}

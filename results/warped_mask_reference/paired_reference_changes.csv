@@ -1,0 +1,41 @@
+scope,detector,model,endpoint,n,mean,lo97_5,hi97_5
+also_warp_iou05,RTDETR,geometric,warped minus clean,199,-0.021744467517453597,-0.060146592269429505,0.02344746811004208
+also_warp_iou05,RTDETR,geometric,warped minus clean R-W boundary interaction,178,-0.1471352303083751,-0.30147117385501077,0.0013278940162259661
+also_warp_iou05,RTDETR,population_geo,warped minus clean,199,-0.030467080694375488,-0.04065913021398868,-0.021120360028234676
+also_warp_iou05,RTDETR,population_geo,warped minus clean R-W boundary interaction,178,-0.11776346550303342,-0.15838694431720463,-0.0794753508078843
+also_warp_iou05,RTDETR,oracle_geo,warped minus clean,199,1.1613574683038235,0.2910603893982593,3.534092133899985
+also_warp_iou05,RTDETR,oracle_geo,warped minus clean R-W boundary interaction,178,-1.785680930397863,-7.196351544736914,0.24974559607359909
+also_warp_iou05,RTDETR,diagonal_abs,warped minus clean,199,-1.3649374116722939,-1.5411342769588503,-1.1718902634145938
+also_warp_iou05,RTDETR,diagonal_abs,warped minus clean R-W boundary interaction,178,-0.16669705089697257,-0.6052180088121666,0.21494516697122634
+also_warp_iou05,RTDETR,shrink_0_5,warped minus clean,199,-0.05362887405836835,-0.09426302137993023,0.0026201141157056657
+also_warp_iou05,RTDETR,shrink_0_5,warped minus clean R-W boundary interaction,178,-0.03041280700568762,-0.18098190714941406,0.08122268001588871
+also_warp_iou05,YOLO,geometric,warped minus clean,188,-0.008098514397733087,-0.07546519990514959,0.0663688666436123
+also_warp_iou05,YOLO,geometric,warped minus clean R-W boundary interaction,115,-0.04744371238933973,-0.20286611848596783,0.19796295288814347
+also_warp_iou05,YOLO,population_geo,warped minus clean,188,-0.016608857125688384,-0.03157944628639794,0.002787928021659379
+also_warp_iou05,YOLO,population_geo,warped minus clean R-W boundary interaction,115,-0.047075423518221096,-0.10416695028189936,0.032522106467710504
+also_warp_iou05,YOLO,oracle_geo,warped minus clean,188,0.28023043316194346,0.14528113860855724,0.432451980960412
+also_warp_iou05,YOLO,oracle_geo,warped minus clean R-W boundary interaction,115,-0.32441867450711726,-0.7895539233016818,-0.024642650752464707
+also_warp_iou05,YOLO,diagonal_abs,warped minus clean,188,-0.9769460998231172,-1.1901181219958992,-0.7445974327355559
+also_warp_iou05,YOLO,diagonal_abs,warped minus clean R-W boundary interaction,115,0.004215158888418773,-0.3164852132810383,0.3274156883589805
+also_warp_iou05,YOLO,shrink_0_5,warped minus clean,188,-0.07170940290290201,-0.1340764897167312,-0.01209883301575255
+also_warp_iou05,YOLO,shrink_0_5,warped minus clean R-W boundary interaction,115,-0.03353877388082151,-0.15625655092229884,0.07068800905676549
+fixed_archived_associations,RTDETR,geometric,warped minus clean,199,-0.00813376155724408,-0.050439164135827906,0.04219601885136546
+fixed_archived_associations,RTDETR,geometric,warped minus clean R-W boundary interaction,179,-0.14922499727718083,-0.30104987882243145,-0.014580607486944527
+fixed_archived_associations,RTDETR,population_geo,warped minus clean,199,-0.026357270990244402,-0.036814592849406524,-0.016045165444681774
+fixed_archived_associations,RTDETR,population_geo,warped minus clean R-W boundary interaction,179,-0.11125695090511252,-0.15728828983713056,-0.06806769472014654
+fixed_archived_associations,RTDETR,oracle_geo,warped minus clean,199,1.172238775496566,0.29961265430597195,3.5400231925589654
+fixed_archived_associations,RTDETR,oracle_geo,warped minus clean R-W boundary interaction,179,-1.7194501906817121,-7.126470718266243,0.3493916025302844
+fixed_archived_associations,RTDETR,diagonal_abs,warped minus clean,199,-1.165005393312666,-1.3709411499574706,-0.9427333512689324
+fixed_archived_associations,RTDETR,diagonal_abs,warped minus clean R-W boundary interaction,179,-0.21916886611258546,-0.6872435631919703,0.1720849748436513
+fixed_archived_associations,RTDETR,shrink_0_5,warped minus clean,199,-0.029073744675157692,-0.07193330683519775,0.02869007674546815
+fixed_archived_associations,RTDETR,shrink_0_5,warped minus clean R-W boundary interaction,179,-0.031785109908789404,-0.18815227063562898,0.08545049401791428
+fixed_archived_associations,YOLO,geometric,warped minus clean,188,0.005925342079166445,-0.06296712150844594,0.08017473610466663
+fixed_archived_associations,YOLO,geometric,warped minus clean R-W boundary interaction,115,0.019362855113197852,-0.17055871626579783,0.30040211814672185
+fixed_archived_associations,YOLO,population_geo,warped minus clean,188,-0.008719959600175032,-0.029203434837958033,0.019579798654935737
+fixed_archived_associations,YOLO,population_geo,warped minus clean R-W boundary interaction,115,0.0045699722558810805,-0.09635328436575294,0.1627920826992267
+fixed_archived_associations,YOLO,oracle_geo,warped minus clean,188,0.28903750783281107,0.15325255726644008,0.442903918124194
+fixed_archived_associations,YOLO,oracle_geo,warped minus clean R-W boundary interaction,115,-0.3509808558836857,-0.8225007465471176,-0.04479925480484795
+fixed_archived_associations,YOLO,diagonal_abs,warped minus clean,188,-0.8955649234922811,-1.1108237778918395,-0.6575438359701414
+fixed_archived_associations,YOLO,diagonal_abs,warped minus clean R-W boundary interaction,115,0.14104686456423,-0.21780466091427886,0.5145919839151211
+fixed_archived_associations,YOLO,shrink_0_5,warped minus clean,188,-0.0669177828974099,-0.1292598387820154,-0.0072764314160039135
+fixed_archived_associations,YOLO,shrink_0_5,warped minus clean R-W boundary interaction,115,-0.05490095275089789,-0.17899512282715752,0.04415568299110563

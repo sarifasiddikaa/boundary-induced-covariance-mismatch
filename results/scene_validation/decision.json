@@ -1,0 +1,7 @@
+{
+  "criterion_met": true,
+  "selected_scenes": 200,
+  "exclusion_scan_errors": 0,
+  "qualification": "Conditional on common matched detections. Independent of documented study scene sets, not a new unseen-object or training-independent estimator; calibration is within object on opposite parity.",
+  "confirmatory_status": "prospectively fixed in this code; not externally preregistered; inspect exclusion audit before claiming independence"
+}
